@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Dashboard</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+    <h2>Welcome 🎓</h2>
+    <p id="welcomeText"></p>
+
+    <ul>
+        <li>📚 Courses</li>
+        <li>📝 Assignments</li>
+        <li>📊 Grades</li>
+        <li>📢 Announcements</li>
+    </ul>
+
+    <button onclick="logout()">Logout</button>
+</div>
+
+<script>
+    document.getElementById("welcomeText").innerText =
+        "Hello, " + localStorage.getItem("loggedUser");
+
+    function logout() {
+        localStorage.removeItem("loggedUser");
+        window.location.href = "index.html";
+    }
+</script>
+
+</body>
+</html>
